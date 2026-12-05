@@ -1350,9 +1350,7 @@
       <pages>59-65</pages>
       <abstract>Detecting levels of psychological defence mechanisms in supportive conversations is inherently ambiguous. In the PsyDefDetect shared task at BioNLP 2026 the eight positive defence categories share surface language and differ only in pragmatic function and trained raters reach only moderate inter-annotator agreement. On such a task the decisive lever is not a stronger single model but error independence, since any single representation will waver on the overlapping defence boundaries. We translate this insight into a 9-voter ensemble spanning three orthogonal axes: class granularity (all nine classes for the gatekeeper, only the eight defence classes for the specialists), training method (generative and discriminative) and base model. The system reaches an F1 score of .420 on the hidden test set, placing first among 21 registered teams.</abstract>
       <pdf hash="47857e8e"/>
-      <attachment hash="c04ac315" type="SupplementaryMaterial">2026.bionlp-2.9.SupplementaryMaterial.zip</attachment>
       <attachment hash="1e3681c4" type="SupplementaryMaterial">2026.bionlp-2.9.SupplementaryMaterial.zip</attachment>
-      <attachment hash="61a143cc" type="SupplementaryMaterial">2026.bionlp-2.9.SupplementaryMaterial.txt</attachment>
       <bibkey>steigerwald-etal-2026-nurnberg</bibkey>
       <doi>10.18653/v1/2026.bionlp-2.9</doi>
     </paper>
